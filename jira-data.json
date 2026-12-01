@@ -1,12 +1,39 @@
 [
   {
-    "key": "CISD-3332",
-    "summary": "CLONE - Looker Account for Nikita Reyes",
+    "key": "PR-3519",
+    "summary": "CE Broker: remove first/last name comparison from pre-submission license validation (blocking credit reporting across multiple clients)",
+    "status": "In Progress",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3519"
+  },
+  {
+    "key": "ECE-10074",
+    "summary": "EthosCE Version 7.106 - CORE-5521",
+    "status": "Waiting for support",
+    "type": "Support",
+    "assignee": "Gina Buoncristiano",
+    "reporter": "Gabriela Atkin",
+    "url": "https://gocadmium.atlassian.net/browse/ECE-10074"
+  },
+  {
+    "key": "CISD-4213",
+    "summary": "NEW- Looker Account for Nikita Reyes",
     "status": "Waiting for customer",
     "type": "[System] Service request",
     "assignee": "Jake Pielert",
     "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/CISD-3332"
+    "url": "https://gocadmium.atlassian.net/browse/CISD-4213"
+  },
+  {
+    "key": "PR-3142",
+    "summary": "Expose ACCME JSON API credential fields to site admins for self-service entry",
+    "status": "In Progress",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3142"
   },
   {
     "key": "PR-3017",
@@ -63,24 +90,6 @@
     "url": "https://gocadmium.atlassian.net/browse/PR-3604"
   },
   {
-    "key": "ECE-10074",
-    "summary": "EthosCE Version 7.106 - CORE-5521",
-    "status": "Waiting for customer",
-    "type": "Support",
-    "assignee": "Gina Buoncristiano",
-    "reporter": "Gabriela Atkin",
-    "url": "https://gocadmium.atlassian.net/browse/ECE-10074"
-  },
-  {
-    "key": "PR-3519",
-    "summary": "CE Broker: remove first/last name comparison from pre-submission license validation (blocking credit reporting across multiple clients)",
-    "status": "In Progress",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3519"
-  },
-  {
     "key": "PR-3544",
     "summary": "Let course admins override the \"Close x hours before\" signup cutoff for each live course",
     "status": "Queued for Engineering",
@@ -106,15 +115,6 @@
     "assignee": "Meghan Capiaghi",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/PR-3520"
-  },
-  {
-    "key": "PR-3142",
-    "summary": "Expose ACCME JSON API credential fields to site admins for self-service entry",
-    "status": "In Progress",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3142"
   },
   {
     "key": "INH-47",
