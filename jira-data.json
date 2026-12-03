@@ -1,5 +1,41 @@
 [
   {
+    "key": "PR-3605",
+    "summary": "Update PARS participant category \"physician assistant\" to \"physician associate\"",
+    "status": "Queued for Engineering",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3605"
+  },
+  {
+    "key": "PR-3604",
+    "summary": "Send only valid values (Pharmacist / Pharmacy Technician) in the PARS JSON TargetAudience profession field",
+    "status": "Queued for Engineering",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3604"
+  },
+  {
+    "key": "PR-3544",
+    "summary": "Let course admins override the \"Close x hours before\" signup cutoff for each live course",
+    "status": "Queued for Engineering",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3544"
+  },
+  {
+    "key": "PR-3520",
+    "summary": "CE Broker: show CE Broker name on reported credits and add claim-time license validation (like MOC)",
+    "status": "Product Backlog",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3520"
+  },
+  {
     "key": "PR-3017",
     "summary": "Migrate Cvent integration from SOAP to REST ahead of Cvent's SOAP sunset",
     "status": "In Progress",
@@ -72,33 +108,6 @@
     "url": "https://gocadmium.atlassian.net/browse/FSCDR-23"
   },
   {
-    "key": "PR-3605",
-    "summary": "Update PARS participant category \"physician assistant\" to \"physician associate\"",
-    "status": "New",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3605"
-  },
-  {
-    "key": "PR-3604",
-    "summary": "Send only valid values (Pharmacist / Pharmacy Technician) in the PARS JSON TargetAudience profession field",
-    "status": "New",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3604"
-  },
-  {
-    "key": "PR-3544",
-    "summary": "Let course admins override the \"Close x hours before\" signup cutoff for each live course",
-    "status": "Queued for Engineering",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3544"
-  },
-  {
     "key": "ECE-10425",
     "summary": "Enable SMS texting and Twilio on our site",
     "status": "In Progress",
@@ -106,15 +115,6 @@
     "assignee": "Gina Buoncristiano",
     "reporter": "Chelsea Cliatt",
     "url": "https://gocadmium.atlassian.net/browse/ECE-10425"
-  },
-  {
-    "key": "PR-3520",
-    "summary": "CE Broker: show CE Broker name on reported credits and add claim-time license validation (like MOC)",
-    "status": "Queued for Engineering",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3520"
   },
   {
     "key": "INH-47",
