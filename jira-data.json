@@ -1,5 +1,14 @@
 [
   {
+    "key": "PR-3519",
+    "summary": "CE Broker: remove first/last name comparison from pre-submission license validation (blocking credit reporting across multiple clients)",
+    "status": "In Progress",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3519"
+  },
+  {
     "key": "INH-47",
     "summary": "Migrate IPCE Credit to be child credit",
     "status": "New",
@@ -79,15 +88,6 @@
     "assignee": "Jake Pielert",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/CISD-4213"
-  },
-  {
-    "key": "PR-3519",
-    "summary": "CE Broker: remove first/last name comparison from pre-submission license validation (blocking credit reporting across multiple clients)",
-    "status": "In Progress",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3519"
   },
   {
     "key": "ECE-10074",
