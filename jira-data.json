@@ -1,5 +1,23 @@
 [
   {
+    "key": "INH-47",
+    "summary": "Migrate IPCE Credit to be child credit",
+    "status": "New",
+    "type": "Story",
+    "assignee": "",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/INH-47"
+  },
+  {
+    "key": "INH-49",
+    "summary": "Add DONA credit type mapped to Other profession, with IPCE as child credit",
+    "status": "New",
+    "type": "Task",
+    "assignee": "",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/INH-49"
+  },
+  {
     "key": "FSCDR-20",
     "summary": "Site validation - Operations",
     "status": "Feedback",
@@ -124,15 +142,6 @@
     "assignee": "Gina Buoncristiano",
     "reporter": "Chelsea Cliatt",
     "url": "https://gocadmium.atlassian.net/browse/ECE-10425"
-  },
-  {
-    "key": "INH-47",
-    "summary": "Migrate IPCE Credit to be child credit",
-    "status": "New",
-    "type": "Story",
-    "assignee": "",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/INH-47"
   },
   {
     "key": "PR-3163",
