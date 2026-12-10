@@ -1,12 +1,12 @@
 [
   {
-    "key": "PR-3519",
-    "summary": "CE Broker: remove first/last name comparison from pre-submission license validation (blocking credit reporting across multiple clients)",
-    "status": "In Progress",
-    "type": "New Feature",
+    "key": "PR-3701",
+    "summary": "Cloned content carries over restricted Access tab settings, blocking learners until staff reset to default",
+    "status": "Awaiting Decision",
+    "type": "Bug",
     "assignee": "Meghan Capiaghi",
     "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3519"
+    "url": "https://gocadmium.atlassian.net/browse/PR-3701"
   },
   {
     "key": "INH-47",
@@ -16,6 +16,42 @@
     "assignee": "",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/INH-47"
+  },
+  {
+    "key": "PR-3705",
+    "summary": "Automatically fill the Pharmacist UAN and Technician UAN from JA-PARS after an activity is registered for pharmacy credit",
+    "status": "New",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3705"
+  },
+  {
+    "key": "PR-3704",
+    "summary": "Add Pharmacist UAN and Technician UAN fields to the course Reporting tab for CPE Monitor reporting",
+    "status": "New",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3704"
+  },
+  {
+    "key": "PR-3702",
+    "summary": "ACCME tab: filter MOC specialty/practice area by the selected board and validate the pairing",
+    "status": "New",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3702"
+  },
+  {
+    "key": "PR-3519",
+    "summary": "CE Broker: remove first/last name comparison from pre-submission license validation (blocking credit reporting across multiple clients)",
+    "status": "In Progress",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3519"
   },
   {
     "key": "INH-49",
