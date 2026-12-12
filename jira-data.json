@@ -1,5 +1,32 @@
 [
   {
+    "key": "ECE-10074",
+    "summary": "EthosCE Version 7.106 - CORE-5521",
+    "status": "In Progress",
+    "type": "Support",
+    "assignee": "Gina Buoncristiano",
+    "reporter": "Gabriela Atkin",
+    "url": "https://gocadmium.atlassian.net/browse/ECE-10074"
+  },
+  {
+    "key": "CISD-4213",
+    "summary": "NEW- Looker Account for Nikita Reyes",
+    "status": "In Progress",
+    "type": "[System] Service request",
+    "assignee": "Jake Pielert",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/CISD-4213"
+  },
+  {
+    "key": "PR-3719",
+    "summary": "Parent course Credit item never opens for some learners after all required child courses are complete",
+    "status": "New",
+    "type": "Bug",
+    "assignee": "Hemangi Chawan",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3719"
+  },
+  {
     "key": "INH-47",
     "summary": "Replace standalone IPCE with a new IPCE child credit, and add DONA",
     "status": "Ready For QA",
@@ -7,15 +34,6 @@
     "assignee": "",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/INH-47"
-  },
-  {
-    "key": "INH-49",
-    "summary": "Add",
-    "status": "New",
-    "type": "Task",
-    "assignee": "",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/INH-49"
   },
   {
     "key": "PR-3701",
@@ -115,24 +133,6 @@
     "assignee": "Lilia Bradford",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/PR-3017"
-  },
-  {
-    "key": "CISD-4213",
-    "summary": "NEW- Looker Account for Nikita Reyes",
-    "status": "In Progress",
-    "type": "[System] Service request",
-    "assignee": "Jake Pielert",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/CISD-4213"
-  },
-  {
-    "key": "ECE-10074",
-    "summary": "EthosCE Version 7.106 - CORE-5521",
-    "status": "Waiting for support",
-    "type": "Support",
-    "assignee": "Gina Buoncristiano",
-    "reporter": "Gabriela Atkin",
-    "url": "https://gocadmium.atlassian.net/browse/ECE-10074"
   },
   {
     "key": "PR-3142",
