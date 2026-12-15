@@ -1,5 +1,23 @@
 [
   {
+    "key": "PR-3719",
+    "summary": "Parent course Credit item never opens for some learners after all required child courses are complete",
+    "status": "Awaiting Decision",
+    "type": "Bug",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3719"
+  },
+  {
+    "key": "INH-47",
+    "summary": "Replace standalone IPCE with a new IPCE child credit, and add DONA",
+    "status": "Ready for Code Review",
+    "type": "Story",
+    "assignee": "",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/INH-47"
+  },
+  {
     "key": "ECE-10074",
     "summary": "EthosCE Version 7.106 - CORE-5521",
     "status": "In Progress",
@@ -16,24 +34,6 @@
     "assignee": "Jake Pielert",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/CISD-4213"
-  },
-  {
-    "key": "PR-3719",
-    "summary": "Parent course Credit item never opens for some learners after all required child courses are complete",
-    "status": "New",
-    "type": "Bug",
-    "assignee": "Hemangi Chawan",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3719"
-  },
-  {
-    "key": "INH-47",
-    "summary": "Replace standalone IPCE with a new IPCE child credit, and add DONA",
-    "status": "Ready For QA",
-    "type": "Story",
-    "assignee": "",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/INH-47"
   },
   {
     "key": "PR-3701",
