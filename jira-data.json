@@ -1,14 +1,5 @@
 [
   {
-    "key": "ECE-10074",
-    "summary": "EthosCE Version 7.106 - CORE-5521",
-    "status": "In Progress",
-    "type": "Support",
-    "assignee": "Gina Buoncristiano",
-    "reporter": "Gabriela Atkin",
-    "url": "https://gocadmium.atlassian.net/browse/ECE-10074"
-  },
-  {
     "key": "PR-3719",
     "summary": "Parent course Credit item never opens for some learners after all required child courses are complete",
     "status": "Awaiting Decision",
