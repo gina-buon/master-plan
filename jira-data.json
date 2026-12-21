@@ -1,5 +1,59 @@
 [
   {
+    "key": "PR-3163",
+    "summary": "Flag ACCME connection failures for site admins instead of failing silently",
+    "status": "Queued for Engineering",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3163"
+  },
+  {
+    "key": "CISD-4213",
+    "summary": "NEW- Looker Account for Nikita Reyes",
+    "status": "In Progress",
+    "type": "[System] Service request",
+    "assignee": "Jake Pielert",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/CISD-4213"
+  },
+  {
+    "key": "PR-3701",
+    "summary": "Cloned content carries over restricted Access tab settings, blocking learners until staff reset to default",
+    "status": "Awaiting Decision",
+    "type": "Bug",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3701"
+  },
+  {
+    "key": "PR-3544",
+    "summary": "Let course admins override the \"Close x hours before\" signup cutoff for each live course",
+    "status": "Queued for Engineering",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3544"
+  },
+  {
+    "key": "PR-3520",
+    "summary": "CE Broker: show CE Broker name on reported credits and add claim-time license validation (like MOC)",
+    "status": "Product Backlog",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3520"
+  },
+  {
+    "key": "PR-3749",
+    "summary": "CE Broker: subject-area reporting may overstate hours under new Texas Medical Board guidance (parent + child credits)",
+    "status": "New",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3749"
+  },
+  {
     "key": "ECE-10074",
     "summary": "EthosCE Version 7.106 - CORE-5521",
     "status": "Waiting for customer",
@@ -18,15 +72,6 @@
     "url": "https://gocadmium.atlassian.net/browse/PR-3017"
   },
   {
-    "key": "CISD-4213",
-    "summary": "NEW- Looker Account for Nikita Reyes",
-    "status": "In Progress",
-    "type": "[System] Service request",
-    "assignee": "Jake Pielert",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/CISD-4213"
-  },
-  {
     "key": "PR-3740",
     "summary": "Faceted catalog/search URLs are uncacheable and are taking EthosCE sites down; add product-level protection",
     "status": "New",
@@ -43,15 +88,6 @@
     "assignee": "Meghan Capiaghi",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/PR-3719"
-  },
-  {
-    "key": "PR-3701",
-    "summary": "Cloned content carries over restricted Access tab settings, blocking learners until staff reset to default",
-    "status": "Awaiting Decision",
-    "type": "Bug",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3701"
   },
   {
     "key": "PR-3705",
@@ -108,24 +144,6 @@
     "url": "https://gocadmium.atlassian.net/browse/PR-3604"
   },
   {
-    "key": "PR-3544",
-    "summary": "Let course admins override the \"Close x hours before\" signup cutoff for each live course",
-    "status": "Queued for Engineering",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3544"
-  },
-  {
-    "key": "PR-3520",
-    "summary": "CE Broker: show CE Broker name on reported credits and add claim-time license validation (like MOC)",
-    "status": "Product Backlog",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3520"
-  },
-  {
     "key": "PR-3142",
     "summary": "Expose ACCME JSON API credential fields to site admins for self-service entry",
     "status": "In Progress",
@@ -169,15 +187,6 @@
     "assignee": "Gina Buoncristiano",
     "reporter": "Chelsea Cliatt",
     "url": "https://gocadmium.atlassian.net/browse/ECE-10425"
-  },
-  {
-    "key": "PR-3163",
-    "summary": "Flag ACCME connection failures for site admins instead of failing silently",
-    "status": "Awaiting Decision",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3163"
   },
   {
     "key": "PR-2366",
