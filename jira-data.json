@@ -1,5 +1,50 @@
 [
   {
+    "key": "PR-3701",
+    "summary": "Cloned content carries over restricted Access tab settings, blocking learners until staff reset to default",
+    "status": "Known Issues",
+    "type": "Bug",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3701"
+  },
+  {
+    "key": "PR-3705",
+    "summary": "Automatically fill the Pharmacist UAN and Technician UAN from JA-PARS after an activity is registered for pharmacy credit",
+    "status": "Product Backlog",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3705"
+  },
+  {
+    "key": "PR-3704",
+    "summary": "Add Pharmacist UAN and Technician UAN fields to the course Reporting tab for CPE Monitor reporting",
+    "status": "Product Backlog",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3704"
+  },
+  {
+    "key": "PR-3702",
+    "summary": "ACCME tab: filter MOC specialty/practice area by the selected board and validate the pairing",
+    "status": "Product Backlog",
+    "type": "New Feature",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3702"
+  },
+  {
+    "key": "PR-3719",
+    "summary": "Parent course Credit item never opens for some learners after all required child courses are complete",
+    "status": "Queued for Engineering",
+    "type": "Bug",
+    "assignee": "Meghan Capiaghi",
+    "reporter": "Gina Buoncristiano",
+    "url": "https://gocadmium.atlassian.net/browse/PR-3719"
+  },
+  {
     "key": "PR-3163",
     "summary": "Flag ACCME connection failures for site admins instead of failing silently",
     "status": "Queued for Engineering",
@@ -7,24 +52,6 @@
     "assignee": "Meghan Capiaghi",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/PR-3163"
-  },
-  {
-    "key": "CISD-4213",
-    "summary": "NEW- Looker Account for Nikita Reyes",
-    "status": "In Progress",
-    "type": "[System] Service request",
-    "assignee": "Jake Pielert",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/CISD-4213"
-  },
-  {
-    "key": "PR-3701",
-    "summary": "Cloned content carries over restricted Access tab settings, blocking learners until staff reset to default",
-    "status": "Awaiting Decision",
-    "type": "Bug",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3701"
   },
   {
     "key": "PR-3544",
@@ -81,51 +108,6 @@
     "url": "https://gocadmium.atlassian.net/browse/PR-3740"
   },
   {
-    "key": "PR-3719",
-    "summary": "Parent course Credit item never opens for some learners after all required child courses are complete",
-    "status": "Awaiting Decision",
-    "type": "Bug",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3719"
-  },
-  {
-    "key": "PR-3705",
-    "summary": "Automatically fill the Pharmacist UAN and Technician UAN from JA-PARS after an activity is registered for pharmacy credit",
-    "status": "New",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3705"
-  },
-  {
-    "key": "PR-3704",
-    "summary": "Add Pharmacist UAN and Technician UAN fields to the course Reporting tab for CPE Monitor reporting",
-    "status": "New",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3704"
-  },
-  {
-    "key": "PR-3702",
-    "summary": "ACCME tab: filter MOC specialty/practice area by the selected board and validate the pairing",
-    "status": "New",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3702"
-  },
-  {
-    "key": "PR-3519",
-    "summary": "CE Broker: remove first/last name comparison from pre-submission license validation (blocking credit reporting across multiple clients)",
-    "status": "In Progress",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3519"
-  },
-  {
     "key": "PR-3605",
     "summary": "Update PARS participant category \"physician assistant\" to \"physician associate\"",
     "status": "Queued for Engineering",
@@ -142,15 +124,6 @@
     "assignee": "Meghan Capiaghi",
     "reporter": "Gina Buoncristiano",
     "url": "https://gocadmium.atlassian.net/browse/PR-3604"
-  },
-  {
-    "key": "PR-3142",
-    "summary": "Expose ACCME JSON API credential fields to site admins for self-service entry",
-    "status": "In Progress",
-    "type": "New Feature",
-    "assignee": "Meghan Capiaghi",
-    "reporter": "Gina Buoncristiano",
-    "url": "https://gocadmium.atlassian.net/browse/PR-3142"
   },
   {
     "key": "FSCDR-24",
